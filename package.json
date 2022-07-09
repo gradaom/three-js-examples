@@ -19,8 +19,8 @@
     "build/"
   ],
   "scripts": {
-    "start": "serve examples/",
-    "build": "rollup -c",
+    "start": "node init && serve examples/",
+    "build": "node init && rollup -c",
     "postbuild": "cp build/ProjectedMaterial.module.js examples/lib/"
   },
   "peerDependencies": {
