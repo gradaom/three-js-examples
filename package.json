@@ -34,7 +34,7 @@
     "@types/three": "^0.139.0",
     "eslint-config-accurapp": "^5.1.0",
     "rollup": "^2.70.2",
-    "serve": "^13.0.2",
+    "serve": "^14.2.8",
     "stats.js": "^0.17.0",
     "three": "0.139.2"
   }
